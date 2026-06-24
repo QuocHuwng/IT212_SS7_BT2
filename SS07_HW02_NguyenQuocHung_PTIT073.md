@@ -1,4 +1,3 @@
-Bạn có thể copy nguyên khối dưới đây vào file `.md`:
 
 # BÀI 2: TỐI ƯU PROMPT (THỰC HÀNH VIẾT PROMPT GIẢI NGHĨA STACK TRACE VÀ GỠ LỖI)
 
